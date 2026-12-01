@@ -1,15 +1,30 @@
 # Video Studio AI
 
-Aplicação Android independente para importar e pré-visualizar vídeos.
+Aplicação Android independente do GESTOR AI, feita para Android 8.0 ou superior (API 26), incluindo Android 11.
 
-## Incluído nesta primeira versão
-- Importação de vídeos pelo seletor do Android.
-- Pré-visualização e reprodução.
-- Compatibilidade mínima Android 8.0 (API 26), incluindo Android 11.
-- Compilação automática do APK debug pelo GitHub Actions.
+## Funcionalidades desta versão
+- Importar um vídeo do armazenamento do telefone.
+- Pré-visualizar e reproduzir/pausar o vídeo.
+- Definir o segundo inicial e final.
+- Cortar e exportar o trecho selecionado para MP4 com AndroidX Media3 Transformer.
+- Guardar o MP4 na pasta privada da aplicação: Android/data/com.liedson.videostudio/files/Movies.
 
-## Gerar o APK
-Abre o separador **Actions** e executa **Build Android APK**. Quando a execução terminar com sucesso, descarrega o artefacto `video-studio-ai-debug-apk`.
+## Compilar APK
+O GitHub Actions compila automaticamente a versão debug sempre que há um push na branch `main`.
+1. Abre o separador **Actions**.
+2. Entra na execução mais recente de **Build Android APK**.
+3. Aguarda o estado **Success**.
+4. Descarrega o artefacto `video-studio-ai-debug-apk` e extrai `app-debug.apk`.
 
-## Limitações
-Esta primeira versão é uma base funcional de importação e pré-visualização. Ainda não inclui geração de vídeo por IA, corte avançado, legendas automáticas ou exportação de vídeo editado. HyperFrames e OpenMontage são tecnologias de processamento/produção separadas e não são motores locais Android nesta versão.
+## Limitações atuais
+Esta versão é um editor local básico, não um gerador de vídeo por texto/imagem com IA. Não inclui ainda legendas automáticas, transições, edição de várias faixas, voz IA ou geração de vídeo IA.
+
+OpenCut Mobile é a referência para a experiência Android de edição. HyperFrames e OpenMontage são sistemas de renderização/produção orientados a execução web/servidor; ainda não estão ligados a um backend nesta versão. Não são executados localmente no telefone.
+
+## Tecnologia
+- Kotlin e Android Views.
+- AndroidX Media3 Transformer para exportar MP4.
+- Android Storage Access Framework para selecionar vídeos.
+- GitHub Actions para compilar o APK.
+
+O projeto é separado e não contém integrações nem credenciais do GESTOR AI.
