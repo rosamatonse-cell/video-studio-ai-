@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#10111A" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VIDEO STUDIO AI" android:textColor="#FFFFFF" android:textSize="24sp" android:textStyle="bold"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Editor de vídeo para Android" android:textColor="#A9AEC5" android:textSize="14sp" android:layout_marginTop="5dp"/>
+<FrameLayout android:layout_width="match_parent" android:layout_height="220dp" android:background="#202334" android:layout_marginTop="22dp">
+<VideoView android:id="@+id/videoView" android:layout_width="match_parent" android:layout_height="match_parent"/>
+<TextView android:id="@+id/emptyHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:text="Escolhe um vídeo para começar" android:textColor="#D9DCEF"/>
+</FrameLayout>
+<Button android:id="@+id/chooseButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="＋  Escolher vídeo" android:layout_marginTop="18dp"/>
+<Button android:id="@+id/playButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="▶  Reproduzir / Pausar" android:layout_marginTop="8dp"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="O que podes fazer" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="24dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="• Importar vídeos do telefone&#10;• Pré-visualizar e reproduzir&#10;• Base preparada para edição e exportação" android:textColor="#B9BED2" android:textSize="15sp" android:lineSpacingExtra="7dp" android:layout_marginTop="10dp"/>
+<TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nenhum vídeo selecionado" android:textColor="#00C2A8" android:textSize="13sp" android:layout_marginTop="22dp"/>
+</LinearLayout></ScrollView>
