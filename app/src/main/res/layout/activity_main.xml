@@ -9,7 +9,14 @@
 </FrameLayout>
 <Button android:id="@+id/chooseButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="＋  Escolher vídeo" android:layout_marginTop="18dp"/>
 <Button android:id="@+id/playButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="▶  Reproduzir / Pausar" android:layout_marginTop="8dp"/>
-<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="O que podes fazer" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="24dp"/>
-<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="• Importar vídeos do telefone&#10;• Pré-visualizar e reproduzir&#10;• Base preparada para edição e exportação" android:textColor="#B9BED2" android:textSize="15sp" android:lineSpacingExtra="7dp" android:layout_marginTop="10dp"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cortar vídeo" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="24dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Define o ponto inicial e final em segundos." android:textColor="#A9AEC5" android:textSize="13sp" android:layout_marginTop="5dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+<EditText android:id="@+id/startSeconds" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Início (s)" android:inputType="numberDecimal" android:textColor="#FFFFFF" android:textColorHint="#A9AEC5" android:backgroundTint="#5B5FEF"/>
+<EditText android:id="@+id/endSeconds" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:hint="Fim (s)" android:inputType="numberDecimal" android:textColor="#FFFFFF" android:textColorHint="#A9AEC5" android:backgroundTint="#5B5FEF"/>
+</LinearLayout>
+<Button android:id="@+id/exportButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Exportar MP4" android:layout_marginTop="12dp"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ferramentas disponíveis" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="24dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="• Importar vídeos do telefone&#10;• Pré-visualizar e reproduzir&#10;• Cortar por tempo e exportar MP4&#10;• Guardar no espaço de vídeos da aplicação" android:textColor="#B9BED2" android:textSize="15sp" android:lineSpacingExtra="7dp" android:layout_marginTop="10dp"/>
 <TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nenhum vídeo selecionado" android:textColor="#00C2A8" android:textSize="13sp" android:layout_marginTop="22dp"/>
 </LinearLayout></ScrollView>
