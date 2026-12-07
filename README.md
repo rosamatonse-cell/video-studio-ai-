@@ -1,30 +1,29 @@
-# Video Studio AI
+# Social AI Studio
 
-Aplicação Android independente do GESTOR AI, feita para Android 8.0 ou superior (API 26), incluindo Android 11.
+Aplicação Android em desenvolvimento para criação, edição e organização de conteúdo para TikTok, Instagram, Facebook e YouTube.
 
-## Funcionalidades desta versão
-- Importar um vídeo do armazenamento do telefone.
-- Pré-visualizar e reproduzir/pausar o vídeo.
-- Definir o segundo inicial e final.
-- Cortar e exportar o trecho selecionado para MP4 com AndroidX Media3 Transformer.
-- Guardar o MP4 na pasta privada da aplicação: Android/data/com.liedson.videostudio/files/Movies.
+## Estado real desta versão
+- Android nativo em Kotlin, compatível com Android 8.0 ou superior (API 26).
+- Importar um vídeo do telefone, pré-visualizar e reproduzir/pausar.
+- Definir o início e o fim de um trecho e exportar para MP4 com AndroidX Media3 Transformer.
+- Painel inicial com canais sociais e meta editorial de três vídeos por dia.
+- Verificação inicial Metricool: a marca Liedson Bbr tem TikTok e YouTube ligados.
+
+## Ainda não implementado
+- Geração de vídeo por IA a partir de texto ou imagem.
+- Geração automática de voz, guiões e legendas.
+- Calendário e fila automática de três publicações diárias.
+- Sincronização em tempo real da ligação Metricool dentro da aplicação.
+- Ligações de Instagram e Facebook.
+- Publicação automática multi-rede.
+
+A interface identifica estas funções como integrações futuras; não apresenta publicações, métricas ou ligações falsas.
 
 ## Compilar APK
-O GitHub Actions compila automaticamente a versão debug sempre que há um push na branch `main`.
-1. Abre o separador **Actions**.
-2. Entra na execução mais recente de **Build Android APK**.
-3. Aguarda o estado **Success**.
-4. Descarrega o artefacto `video-studio-ai-debug-apk` e extrai `app-debug.apk`.
-
-## Limitações atuais
-Esta versão é um editor local básico, não um gerador de vídeo por texto/imagem com IA. Não inclui ainda legendas automáticas, transições, edição de várias faixas, voz IA ou geração de vídeo IA.
-
-OpenCut Mobile é a referência para a experiência Android de edição. HyperFrames e OpenMontage são sistemas de renderização/produção orientados a execução web/servidor; ainda não estão ligados a um backend nesta versão. Não são executados localmente no telefone.
+O workflow GitHub Actions do repositório compila o APK debug após um push para main. Abre Actions, seleciona a execução mais recente e descarrega o artefacto APK quando o workflow terminar com sucesso.
 
 ## Tecnologia
 - Kotlin e Android Views.
-- AndroidX Media3 Transformer para exportar MP4.
-- Android Storage Access Framework para selecionar vídeos.
+- AndroidX Media3 Transformer.
+- Android Storage Access Framework.
 - GitHub Actions para compilar o APK.
-
-O projeto é separado e não contém integrações nem credenciais do GESTOR AI.
