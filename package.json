@@ -1,0 +1,16 @@
+{
+  "name": "bbr-ia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BBR IA - multi-agent AI workspace by Liedson Frank Cuna",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
